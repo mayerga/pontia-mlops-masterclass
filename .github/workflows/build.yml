@@ -19,7 +19,7 @@ jobs:
     steps:
       - name: Generate RUN_NAME
         run: echo "RUN_NAME=run-$(date +'%Y%m%d-%H%M%S')" >> $GITHUB_ENV
-
+        
       - name: Checkout code
         uses: actions/checkout@v3
 
